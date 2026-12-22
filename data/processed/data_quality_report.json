@@ -1,0 +1,204 @@
+{
+  "event_date": "2022-02-24",
+  "assets": {
+    "NIFTY 50": {
+      "files": [
+        "NIFTY 50_Historical_2021.csv",
+        "NIFTY 50_Historical_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "Open": 0,
+        "High": 0,
+        "Low": 0,
+        "Close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    },
+    "NIFTY BANK": {
+      "files": [
+        "NIFTY BANK_Historical_2021.csv",
+        "NIFTY BANK_Historical_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "Open": 0,
+        "High": 0,
+        "Low": 0,
+        "Close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    },
+    "NIFTY IT": {
+      "files": [
+        "NIFTY IT_Historical_2021.csv",
+        "NIFTY IT_Historical_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "Open": 0,
+        "High": 0,
+        "Low": 0,
+        "Close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    },
+    "NIFTY OIL & GAS": {
+      "files": [
+        "NIFTY OIL & GAS_Historical_2021.csv",
+        "NIFTY OIL & GAS_Historical_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "Open": 148,
+        "High": 148,
+        "Low": 148,
+        "Close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    },
+    "NIFTY METAL": {
+      "files": [
+        "NIFTY METAL_Historical_2021.csv",
+        "NIFTY METAL_Historical_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "Open": 0,
+        "High": 0,
+        "Low": 0,
+        "Close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    },
+    "NIFTY AUTO": {
+      "files": [
+        "NIFTY AUTO_Historical_2021.csv",
+        "NIFTY AUTO_Historical_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "Open": 0,
+        "High": 0,
+        "Low": 0,
+        "Close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    },
+    "NIFTY FMCG": {
+      "files": [
+        "NIFTY FMCG_Historical_2021.csv",
+        "NIFTY FMCG_Historical_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "Open": 0,
+        "High": 0,
+        "Low": 0,
+        "Close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    },
+    "NIFTY PHARMA": {
+      "files": [
+        "NIFTY PHARMA_Historical_2021.csv",
+        "NIFTY PHARMA_Historical_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "Open": 0,
+        "High": 0,
+        "Low": 0,
+        "Close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    }
+  },
+  "macro": {
+    "INDIA_VIX": {
+      "files": [
+        "hist_india_vix_2021.csv",
+        "hist_india_vix_2022.csv"
+      ],
+      "rows": 496,
+      "min_date": "2021-01-01",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls": {
+        "vix_open": 0,
+        "vix_high": 0,
+        "vix_low": 0,
+        "vix_close": 0
+      },
+      "missing_vs_nifty50": 0,
+      "extra_vs_nifty50": 0
+    },
+    "BRENT_CRUDE": {
+      "file": "DCOILBRENTEU.csv",
+      "rows_raw": 520,
+      "min_date": "2021-01-04",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls_raw": 15,
+      "nse_aligned_ffilled_days": 14
+    },
+    "USD_INR": {
+      "file": "DEXINUS.csv",
+      "rows_raw": 520,
+      "min_date": "2021-01-04",
+      "max_date": "2022-12-30",
+      "duplicates_removed": 0,
+      "nulls_raw": 21,
+      "nse_aligned_ffilled_days": 22
+    }
+  },
+  "calendar": {
+    "total_trading_days": 496,
+    "min_date": "2021-01-01",
+    "max_date": "2022-12-30",
+    "min_t": -285,
+    "max_t": 210,
+    "window_counts": {
+      "Estimation [-250,-31]": 220,
+      "Post Late [121+]": 90,
+      "Post Extended [61,120]": 60,
+      "Pre-Estimation": 35,
+      "Post Medium [31,60]": 30,
+      "Event Window [-10,+10]": 21,
+      "Pre-Event Buffer [-30,-11]": 20,
+      "Post Short [11,30]": 20
+    }
+  }
+}
